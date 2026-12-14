@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Super Tech — quality computer components and technology products.">
+  <meta name="theme-color" content="#0b0b0c">
+  <title>Super Tech — Technology. Made Better.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement" data-i18n="announcement">A better way to shop technology.</div>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Super Tech home">Super Tech</a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" data-i18n="home">Home</a>
+      <a href="#products" data-category-link="Graphics Cards" data-i18n="gpus">Graphics Cards</a>
+      <a href="#products" data-category-link="Processors" data-i18n="cpus">Processors</a>
+      <a href="#products" data-category-link="Motherboards" data-i18n="boards">Motherboards</a>
+      <a href="#products" data-category-link="RAM" data-i18n="ram">RAM</a>
+      <a href="#products" data-category-link="Storage" data-i18n="storage">Storage</a>
+      <a href="#products" data-i18n="allProducts">All Products</a>
+    </nav>
+    <div class="header-actions">
+      <button class="language-button" id="languageToggle" type="button" aria-label="Change language">عربي</button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow" data-i18n="eyebrow">THE NEXT COMPONENT OF YOUR BUILD</p>
+        <h1 data-i18n="heroTitle">Technology.<br><span>Made Better.</span></h1>
+        <p class="hero-description" data-i18n="heroDescription">Discover quality computer components and technology products, all in one place.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#products" data-i18n="shopNow">Shop Now <span>↗</span></a>
+          <a class="text-link" href="#categories" data-i18n="explore">Explore categories <span>→</span></a>
+        </div>
+      </div>
+      <div class="hero-art reveal" aria-label="Abstract premium technology artwork">
+        <div class="halo"></div>
+        <div class="chip">
+          <div class="chip-inner"><span>ST</span><small>SUPER TECH</small></div>
+          <i class="pin p1"></i><i class="pin p2"></i><i class="pin p3"></i><i class="pin p4"></i>
+          <i class="pin p5"></i><i class="pin p6"></i><i class="pin p7"></i><i class="pin p8"></i>
+        </div>
+        <div class="art-caption">ENGINEERED FOR YOUR NEXT MOVE</div>
+      </div>
+      <div class="hero-bottom"><span data-i18n="scroll">SCROLL TO DISCOVER</span><span class="scroll-line"></span><span>01 / 04</span></div>
+    </section>
+
+    <section class="intro-section section-wrap reveal">
+      <p class="eyebrow" data-i18n="curated">CURATED TECHNOLOGY</p>
+      <h2 data-i18n="introTitle">The right components.<br><span>The right experience.</span></h2>
+      <p data-i18n="introText">Explore essential PC components with clear product information and direct, personal ordering.</p>
+    </section>
+
+    <section class="categories-section section-wrap" id="categories">
+      <div class="section-heading reveal"><div><p class="eyebrow" data-i18n="browse">BROWSE BY CATEGORY</p><h2 data-i18n="categoriesTitle">Find your component.</h2></div><a class="text-link" href="#products" data-i18n="viewAll">View all products →</a></div>
+      <div class="category-grid">
+        <button class="category-card category-dark reveal" data-filter="Graphics Cards"><span class="category-index">01</span><span class="category-symbol">▱</span><strong data-i18n="gpus">Graphics Cards</strong><small>GPU</small></button>
+        <button class="category-card category-silver reveal" data-filter="Processors"><span class="category-index">02</span><span class="category-symbol">▦</span><strong data-i18n="cpus">Processors</strong><small>CPU</small></button>
+        <button class="category-card category-light reveal" data-filter="Motherboards"><span class="category-index">03</span><span class="category-symbol">⌗</span><strong data-i18n="boards">Motherboards</strong><small>MAINBOARD</small></button>
+        <button class="category-card category-mid reveal" data-filter="RAM"><span class="category-index">04</span><span class="category-symbol">▥</span><strong data-i18n="ram">RAM</strong><small>MEMORY</small></button>
+        <button class="category-card category-light reveal" data-filter="Storage"><span class="category-index">05</span><span class="category-symbol">▤</span><strong data-i18n="storage">Storage</strong><small>SSD / HDD</small></button>
+        <button class="category-card category-dark reveal" data-filter="Other"><span class="category-index">06</span><span class="category-symbol">⌘</span><strong data-i18n="accessories">Accessories & more</strong><small>DISCOVER</small></button>
+      </div>
+    </section>
+
+    <section class="products-section section-wrap" id="products">
+      <div class="section-heading reveal"><div><p class="eyebrow" data-i18n="selection">THE SUPER TECH SELECTION</p><h2 data-i18n="productsTitle">Explore products.</h2></div><span class="product-count" id="productCount">0 PRODUCTS</span></div>
+      <div class="toolbar reveal">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search products..." data-i18n-placeholder="searchPlaceholder"></label>
+        <select id="categoryFilter" aria-label="Filter category"><option value="all" data-i18n="allCategories">All categories</option></select>
+        <select id="sortFilter" aria-label="Sort products"><option value="featured" data-i18n="sortFeatured">Featured</option><option value="low" data-i18n="sortLow">Price: low to high</option><option value="high" data-i18n="sortHigh">Price: high to low</option><option value="new" data-i18n="sortNew">Newest</option></select>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <div class="empty-state"><span class="empty-mark">ST</span><h3 data-i18n="emptyTitle">Your next upgrade starts here.</h3><p data-i18n="emptyText">Products will appear here as soon as they are added to the store.</p></div>
+      </div>
+    </section>
+
+    <section class="contact-band reveal">
+      <div><p class="eyebrow" data-i18n="personal">PERSONAL, DIRECT, SIMPLE</p><h2 data-i18n="contactTitle">Have something<br>in mind?</h2><p data-i18n="contactText">Talk to us about a product, availability, or your next PC build.</p></div>
+      <a class="button button-light" id="contactWhatsApp" href="https://wa.me/201040205400" target="_blank" rel="noopener" data-i18n="contactUs">Contact us on WhatsApp ↗</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top"><a class="wordmark footer-wordmark" href="#home">Super Tech</a><p data-i18n="footerLine">Technology, thoughtfully selected.</p><a class="footer-contact" href="https://wa.me/201040205400" target="_blank" rel="noopener">WhatsApp ↗</a></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Super Tech</span><span data-i18n="footerNote">All prices are shown in EGP.</span><button class="admin-open" id="adminOpen" type="button" data-i18n="admin">Store management</button></div>
+  </footer>
+
+  <div class="modal-backdrop" id="productModal" aria-hidden="true"><div class="modal product-modal"><button class="modal-close" data-close="productModal" aria-label="Close">×</button><div id="productModalContent"></div></div></div>
+  <div class="modal-backdrop" id="adminModal" aria-hidden="true"><div class="modal admin-modal"><button class="modal-close" data-close="adminModal" aria-label="Close">×</button><div class="admin-heading"><p class="eyebrow">SUPER TECH / LOCAL TOOLS</p><h2 data-i18n="adminTitle">Store management</h2><p class="admin-warning" data-i18n="adminWarning">This starter dashboard saves products only in this browser. It is not a secure online admin system.</p></div>
+    <form id="productForm" class="admin-form">
+      <input type="hidden" id="editId">
+      <div class="form-grid">
+        <label><span>Product name (English)</span><input id="nameEn" required maxlength="100"></label>
+        <label><span>اسم المنتج (عربي)</span><input id="nameAr" maxlength="100" dir="rtl"></label>
+        <label><span>Description (English)</span><textarea id="descEn" rows="3"></textarea></label>
+        <label><span>الوصف (عربي)</span><textarea id="descAr" rows="3" dir="rtl"></textarea></label>
+        <label><span>Price (EGP)</span><input id="price" type="number" min="0" step="0.01" required></label>
+        <label><span>Category</span><select id="productCategory" required></select></label>
+        <label><span>Image URL (optional)</span><input id="imageUrl" type="url" placeholder="https://..."></label>
+        <label><span>Specifications</span><input id="specs" placeholder="e.g. 16GB, DDR4, 3200MHz"></label>
+        <label class="check-label"><input id="available" type="checkbox" checked><span>Available</span></label>
+        <label class="check-label"><input id="featured" type="checkbox"><span>Featured product</span></label>
+      </div>
+      <div class="form-actions"><button class="button button-dark" type="submit" data-i18n="saveProduct">Save product</button><button class="button button-outline" id="resetForm" type="button" data-i18n="clearForm">Clear</button></div>
+    </form>
+    <div class="admin-list-heading"><h3 data-i18n="manageProducts">Manage products</h3><button class="text-link" id="exportData" type="button" data-i18n="export">Export product data ↓</button></div>
+    <div id="adminProductList" class="admin-product-list"></div>
+    <p class="admin-footnote" data-i18n="adminFootnote">For a live store with private admin access and shared product updates, connect a real backend before publishing.</p>
+  </div></div>
+  <script src="app.js"></script>
+</body>
+</html>
